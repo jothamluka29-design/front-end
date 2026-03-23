@@ -1,0 +1,50 @@
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(212, 45%, 89%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 20px;
+    padding: 16px;
+    max-width: 320px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0px 25px 25px rgba(0, 0, 0, 0, 5, green, blue, alpha);
+
+}
+
+.card_image {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+}
+
+.card_content {
+    padding: 24px, 8px 16px;
+}
+
+.card_text {
+    font-size: 0.9375rem;
+    font-weight: 400;
+    color: hsl(216, 15%, 48%);
+    line-height: 1.6;
+}
+
+.card_tiitle {
+    font-size: 1.375rem;
+    font-weight: 700;
+    color: hsl(218 44% 22%);
+    line-height: 1.3;
+    margin-bottom: 16px;
+}
